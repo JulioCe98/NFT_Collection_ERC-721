@@ -1,0 +1,11 @@
+{
+    "name": "NFT 1",
+    "description": "NFT 1 Description",
+    "image": "ipfs://bafybeicxq5jgbzy2h3sji22dtwglyyp2ooejaef6bx2dy3ft73dqa2wuha",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "5"
+        }
+    ]
+}

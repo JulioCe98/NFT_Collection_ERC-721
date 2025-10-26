@@ -1,0 +1,11 @@
+{
+    "name": "NFT 0",
+    "description": "NFT 0 Description",
+    "image": "ipfs://bafybeidvx4qk5m5egutoevus4fxxsvjep35dkwdiypbitgddzeqs4oag5m",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "0"
+        }
+    ]
+}
